@@ -3,6 +3,7 @@ js,slack,Botkitの研究を兼ねているため、至らない点しかない�
 
 参考にしたページ
 http://qiita.com/nobukatsu/items/88917a2348628244bc42
+
 これを見てセットアップすると動くはず
 
 
