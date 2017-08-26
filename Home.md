@@ -4,6 +4,13 @@ js,slack,Botkitの研究を兼ねているため、至らない点しかない�
 参考にしたページ
 http://qiita.com/nobukatsu/items/88917a2348628244bc42
 
-これを見てセットアップすると動くはず
+動かし方
+1.git clone
+
+2.nodeモジュールの入っているファイルを一度削除（node_mojules?）
+
+3.sudo npm install
+
+4.botkit起動
 
 
